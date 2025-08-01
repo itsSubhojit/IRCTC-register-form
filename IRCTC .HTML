@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRCTC</title>
+    <style>
+       h3{
+        background-color:lightblue;
+       }
+       
+       h4 {
+        color: red;
+       }
+    
+    h2 a{
+        text-align: center;
+        background-color: lightblue;
+    }
+    div{
+        text-align: center;
+    }
+    
+    .left{
+        float: left;
+    }
+    .right{
+        float: right;
+    }
+    
+    </style>
+</head>
+<body>
+
+ <div class="conatiner">
+ <img src="IRCTC LOGO/IRCTC-Preview.png" alt="IRCTC LOGO" class="left" width="150" height="100">
+ 
+ <img src="CRIS LOGO/CRIS 1.jpeg" alt="CRIS LOGO" class="right" width="100" height="100">
+</div>
+
+   <h3>Individual Registration</h3>
+   <h4>*mandatory</h4>
+   <form name="reg-frm">
+    <table cellpadding="7">
+        <tbody>
+            <tr>
+                <td>User Id</td>
+                <td>
+                    <input type="text" name="user-id" required placeholder="TEST">
+                    <a href="check availability">check availability</a>
+                </td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="pwd"></td>
+            </tr>
+            <tr>
+                <td>Confirm Password</td>
+                <td><input type="password" name="confirm-pwd"></td>
+            </tr>
+            <tr>
+                <td style="color: blue;" colspan="2">If you forget your password, we will identify you with this information:</td>
+            </tr>
+            <tr>
+                <td>Security Question</td>
+                <td>
+                    <input type="text" name="security-question" required placeholder="What is your pet's name?">
+                </td>
+            </tr>
+            <tr>
+                <td>Security Answer</td>
+                <td><input type="text" name="security-answer"></td>
+            </tr>
+            <tr>
+                <td>Preferred Language</td>
+                <td>
+                    <select name="lang">
+                        <option value="English">English</option>
+                        <option value="Bangla">Bangla</option>
+                        <option value="Hindi">Hindi</option>
+                    </select>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Personal Details</h3>
+    <table cellpadding="7">
+        <tbody>
+            <tr>
+                <td>First Name</td>
+                <td><input type="text" name="first-name" required placeholder="Enter your first name"></td>
+            </tr>
+            <tr>
+                <td>Middle Name</td>
+                <td><input type="text" name="middle-name" placeholder="Enter your middle name"> (optional)</td>
+            </tr>
+            <tr>
+                <td>Last Name</td>
+                <td><input type="text" name="last-name" required placeholder="Enter your last name"></td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td><input type="radio" name="gender" value="Male" checked>Male</td>
+                <td><input type="radio" name="gender" value="Female" checked>Female</td>
+            </tr>
+            <tr>
+                <td>Marital Status</td>
+                <td><input type="radio" name="marital Status" value="Married" checked>Married</td>
+                <td><input type="radio" name="marital Status" value="Unmarried" checked>Unmarried</td>
+            </tr>
+            <tr>
+                <td>Date of Birth</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td>Occupation</td>
+                <td>
+                 <select name="Occupation" id="">
+                  <option value="Service">Service</option>
+                  <option value="Bussiness">Bussiness</option>
+                  <option value="Public servent">Public servent</option>
+                 </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Aadhaar Card No.</td>
+                <td><input type="text" name="aadhaar card no" >(optional)</td>
+            </tr>
+            <tr>
+                <td>PAN Card</td>
+                <td><input type="text" name="pan card no">(optional)</td>
+            </tr>
+            <tr>
+                <td>Email-ID</td>
+                <td><input type="email id" name="email-id"></td>
+            </tr>
+            <tr>
+                <td>Mobile*</td>
+                <td>+91 <input type="number"></td>
+            </tr>
+            <tr>
+                <td>Nationality</td>
+                <td>
+                    <select name="Nationality">
+                        <option value="India">India</option>
+                        <option value="US">US</option>
+                    </select>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <h3>Residental Address</h3>
+    <table cellpadding="7">
+        <tbody>
+            <tr>
+                <td>Flat/Door/Block No.*</td>
+                <td><input type="text" name="Flat/Door/Block No." ></td>
+            </tr>
+            <tr>
+                <td>Street/Lane</td>
+                <td><input type="text" name="street">(optional)</td>
+            </tr>
+            <tr>
+                <td>Area/Locality</td>
+                <td><input type="text" name="Area/Locality">(optional)</td>
+            </tr>
+            <tr>
+                <td>Country*</td>
+                <td>
+                    <select name="country">
+                        <option value="India">India</option>
+                        <option value="US">US</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>pincode*</td>
+                <td><input type="number" name="pincode"></td>
+            </tr>
+            <tr>
+                <td>state*</td>
+                <td>
+                    <select name="state">
+                        <option value="Delhi">Delhi</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Kolkata">Kolkata</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>City/Town*</td>
+                <td>
+                    <select name="city/town">
+                        <option value="Central Delhi">Centarl Delhi</option>
+                        <option value="Navi Mumbai">Navi Mumbai</option>
+                        <option value="East Kolkata">East Kolkata</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Post office*</td>
+                <td>
+                    <select name="post office">
+                        <option value="Pahar Ganj s.o">Pahar Ganj s.o</option>
+                        <option value="centarl Mumbai p.o">Centarl Mumbai p.o</option>
+                        <option value="Barasat p.o">Barasat s.o</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>phone*</td>
+                <td><input type="number" name="phone"></td>
+            </tr>
+            <tr>
+                <td>copy Residence to office Address</td>
+                <td><input type="checkbox" name="" value="Yes" checked>Yes</td>
+                <td><input type="checkbox" name="" value="No" checked>No</td>
+            </tr>
+        </tbody>
+    </table>
+    <h2>YAD9K</h2>
+    <table cellpadding="7">
+        <tbody>
+            <tr>
+                <td>Type code shown</td>
+                <td style="color:blue"><input type="text" name="type code shown">refresh</td>
+                <td>(capctha letters are case sensitive and to be entered in Upper case only)</td>
+            </tr>
+         </tbody>
+        </table>
+        <table>
+        <tbody>
+            <h3 style="color:green">subscription in IRCTC New letters promotion IRCTC SBI card through email/SMS</h3>
+            <tr>
+                <td style="color:blue">IRCTC Newsletters</td>
+                <td><input type="checkbox" name="" value="Yes" >Yes</td>
+                <td><input type="checkbox" name="" value="No" >No</td>
+            </tr>
+            <tr>
+                <td style="color:blue">Commercial Promotions</td>
+                <td><input type="checkbox" name="" value="Yes" >Yes</td>
+                <td><input type="checkbox" name="" value="No" >No</td>
+            </tr>
+            <tr>
+                <td style="color:blue">Please Inform me ABOUT IRCTC SBI card through phone</td>
+                <td><input type="checkbox" name="" value="Yes" >Yes</td>
+                <td><input type="checkbox" name="" value="No" >No</td>
+            </tr>
+            <tr>
+               
+            </tr>
+        </tbody>
+     </table>
+    <div><h2><a href="Submit Registration Form">Submit Registration Form>>></a></h2></div>
+   </form>
+</body>
+</html>
+
+
+
